@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Model files (bisa di-regenerate dari scripts)
+dataset/models/*.pkl
+
+# Data files (besar atau sensitif; gunakan placeholder jika perlu)
+dataset/data/*.csv
+
+# Results files (bisa di-regenerate)
+dataset/results/*.txt
+
+# IDE files (opsional, jika menggunakan VS Code)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
